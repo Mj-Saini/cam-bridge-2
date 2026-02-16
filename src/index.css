@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=Assistant:wght@200..800&display=swap');
+@import "tailwindcss";
+
+.ff_assistant {
+  font-family: "Assistant", sans-serif;
+}
+@font-face {
+  font-family: 'Begum Sans';
+  src: url('./assets/fonts/BegumSans-Light.otf');
+  font-weight: 300;
+}
+
+@font-face {
+  font-family: 'Begum Sans';
+  src: url('./assets/fonts/BegumSans-Regular.otf');
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: 'Begum Sans';
+  src: url('./assets/fonts/BegumSans-Medium.otf');
+  font-weight: 500;
+}
+
+@font-face {
+  font-family: 'Begum Sans';
+  src: url('./assets/fonts/BegumSans-Semibold.otf');
+  font-weight: 600;
+}
+
+@font-face {
+  font-family: 'Begum Sans';
+  src: url('./assets/fonts/BegumSans-Bold.otf');
+  font-weight: 700;
+}
+@layer components {
+  .footer-link {
+    @apply font-semibold text-[#919191] text-base lg:text-lg transition-colors duration-300 hover:text-white;
+  }
+
+  .footer-icon {
+    @apply transition-transform duration-300 hover:scale-110 hover:text-white;
+  }
+}
+
+body {
+  font-family: 'Begum Sans', sans-serif;
+}
+
+:root {
+  --color-primary-gold: #b08d57;
+    --color-text-dark: #1a1a1a;
+    --color-text-muted: #555555;
+    --color-white: #ffffff;
+  
+    --font-primary: 'Georgia', serif;
+}
+
+
+
+@keyframes arrow-slide {
+  0% {
+    transform: translateX(0);
+  }
+
+  50% {
+    transform: translateX(6px);
+  }
+
+  100% {
+    transform: translateX(0);
+  }
+}
+
+@media (min-width:1280px) {
+  .custom_container {
+    max-width: 1488px;
+    margin: 0 auto;
+  }
+}
+
+

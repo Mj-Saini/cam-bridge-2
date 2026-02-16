@@ -1,0 +1,230 @@
+
+    .text_gradient {
+      background: linear-gradient(115.17deg, #85613F 0%, #C29B72 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .text_gradient2 {
+      background: linear-gradient(269.81deg, #C18A34 0%, #F2D24E 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      color: transparent;
+    }
+ .gradient_border {
+   position: relative;
+   border-radius: 12px;
+   /* 👈 radius yaha control hoga */
+   background: white;
+   /* ya jo bg chahiye */
+ }
+
+ .gradient_border::before {
+   content: "";
+   position: absolute;
+   inset: 0;
+   padding: 1px;
+   /* 👈 border thickness */
+   border-radius: inherit;
+   background: linear-gradient(115.17deg, #85613F 0%, #C29B72 100%);
+
+   /* MAGIC PART */
+   -webkit-mask:
+     linear-gradient(#000 0 0) content-box,
+     linear-gradient(#000 0 0);
+   -webkit-mask-composite: xor;
+   mask-composite: exclude;
+
+   pointer-events: none;
+ }
+
+
+ .border_top_gradient {
+   position: relative;
+ }
+
+ .border_top_gradient::before {
+   content: "";
+   position: absolute;
+   top: 0;
+   left: 0;
+   height: 4px;
+   /* border thickness */
+   width: 100%;
+   background: linear-gradient(269.81deg, #C18A34 0%, #F2D24E 100%);
+ }
+ .border_bottom_gradient {
+   position: relative;
+ }
+
+ .border_bottom_gradient::before {
+   content: "";
+   position: absolute;
+   bottom: 0;
+   left: 0;
+   height: 2px;
+   /* border thickness */
+   width: 100%;
+   background: linear-gradient(115.17deg, #85613F 0%, #C29B72 100%);
+ }
+
+        /* ===== RANGE TRACK ===== */
+        .custom-range {
+          -webkit-appearance: none;
+          appearance: none;
+          width: 100%;
+          height: 12px;
+          background: #E0E0E0;
+          /* full track color */
+          border-radius: 999px;
+          outline: none;
+        }
+    
+        /* ===== TRACK (FIREFOX) ===== */
+        .custom-range::-moz-range-track {
+          height: 12px;
+          background: #E0E0E0;
+          border-radius: 999px;
+        }
+    
+        /* ===== THUMB (DOT) ===== */
+        .custom-range::-webkit-slider-thumb {
+          -webkit-appearance: none;
+          appearance: none;
+          width: 24px;
+          height: 24px;
+          background: #013E99;
+          /* DOT COLOR */
+          border-radius: 50%;
+          border: 3px solid white;
+          box-shadow: 0 0 indicate rgba(0, 0, 0, 0.15);
+          cursor: pointer;
+          /* center dot on track */
+        }
+    
+        .custom-range::-moz-range-thumb {
+          width: 24px;
+          height: 24px;
+          background: #013E99;
+          border-radius: 50%;
+          border: none;
+          cursor: pointer;
+        }
+
+
+/* PRODUCT PAGE RANGE */
+                .gradient-accent {
+                  -webkit-appearance: none;
+                  appearance: none;
+                  width: 100%;
+                  height: 10px;
+                  border-radius: 999px;
+                  background: #A8A8A8;
+                  outline: none;
+                }
+        
+                /* Dynamic Gradient Fill */
+                .gradient-accent::-webkit-slider-runnable-track {
+                  height: 10px;
+                  border-radius: 999px;
+                  background: linear-gradient(115.17deg, #85613F 0%, #C29B72 100%) 0 / var(--fill, 0%) 100% no-repeat,
+                    #A8A8A8;
+                }
+        
+                /* Thumb */
+                .gradient-accent::-webkit-slider-thumb {
+                  -webkit-appearance: none;
+                  appearance: none;
+                  width: 22px;
+                  height: 22px;
+                  border-radius: 50%;
+                  background: #8B6B47;
+                  cursor: pointer;
+                  border: none;
+                  margin-top: -7px;
+                }
+        
+                /* Firefox */
+                .gradient-accent::-moz-range-track {
+                  height: 10px;
+                  border-radius: 999px;
+                  background: #A8A8A8;
+                }
+        
+                .gradient-accent::-moz-range-progress {
+                  background: linear-gradient(115.17deg, #85613F 0%, #C29B72 100%);
+                  height: 10px;
+                  border-radius: 999px;
+                }
+        
+                .gradient-accent::-moz-range-thumb {
+                  width: 22px;
+                  height: 22px;
+                  border-radius: 50%;
+                  background: #8B6B47;
+                  border: none;
+                  cursor: pointer;
+                }
+
+
+                /* COMPONENT RANGESLIDER */
+                                .range_slider {
+                                  appearance: none;
+                                  height: 12px;
+                                  background: #BDBDBD;
+                                  border-radius: 999px;
+                                  outline: none;
+                                }
+                
+                                /* Blue Circle Thumb */
+                                .range_slider::-webkit-slider-thumb {
+                                  appearance: none;
+                                  height: 32px;
+                                  width: 32px;
+                                  background: white;
+                                  border: 4px solid #2563EB;
+                                  border-radius: 50%;
+                                  cursor: pointer;
+                                }
+                
+                                .range_slider::-moz-range-thumb {
+                                  height: 32px;
+                                  width: 32px;
+                                  background: white;
+                                  border: 4px solid #2563EB;
+                                  border-radius: 50%;
+                                  cursor: pointer;
+                                }
+
+
+
+/* SLICK SLIDER */
+   .slick-dots{ position: absolute;
+    bottom: -48px !important;
+    color: #B3B3B3 !important;
+    z-index: 1 !important;
+}
+
+.slick-dots li button:before {
+  font-size: 14px !important;}
+
+.slick-dots li  {
+      margin: 0 3px !important;
+    }
+.slick-dots li.slick-active button:before {
+  opacity: .75;
+  color: transparent !important;
+  margin: -3px 0 0 0 !important;
+
+}
+.slick-dots li.slick-active button {
+  background: linear-gradient(115.17deg, #85613F 0%, #C29B72 100%) !important;
+  height: 12px !important;
+  width: 24px !important;
+  color: transparent !important;
+  border-radius: 50px !important;
+  
+}
